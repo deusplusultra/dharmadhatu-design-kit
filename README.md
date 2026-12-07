@@ -27,8 +27,10 @@
 
 ---
 
-## Companion Production Backend Repo
+## Companion Production Backend Repo (Live on Fly.io + Supabase)
 
+- **Live Production API**: `https://dharmadhatu-backend.fly.dev` (Health: `https://dharmadhatu-backend.fly.dev/api/health`)
+- **Live WebSocket Ceremony Shard**: `wss://dharmadhatu-backend.fly.dev/ws/sanctuary?realm=shakyamuni&tz=UTC`
 - **GitHub**: [`deusplusultra/dharmadhatu-backend`](https://github.com/deusplusultra/dharmadhatu-backend)
 - **Quick Local Run** (zero external keys needed — auto-runs in local SQLite + dev Stripe simulation):
   ```bash
